@@ -1,0 +1,23 @@
+colors = [
+    "red", "blue", "green", "yellow", "orange", "purple", "pink", "brown", "black", "white",
+    "gray", "cyan", "magenta", "maroon", "navy", "teal", "olive", "lime", "aqua", "fuchsia",
+    "gold", "silver", "bronze", "beige", "ivory", "coral", "peach", "lavender", "violet", "indigo",
+    "turquoise", "plum", "orchid", "mint", "salmon", "khaki", "crimson", "emerald", "jade", "amber",
+    "apricot", "azure", "burgundy", "charcoal", "chestnut", "copper", "cream", "eggplant", "forest green", "honeydew",
+    "lemon", "light blue", "light green", "light pink", "light gray", "mustard", "ochre", "papaya", "pearl", "periwinkle",
+    "rose", "ruby", "sapphire", "scarlet", "sea green", "sepia", "sky blue", "slate", "tan", "tangerine",
+    "thistle", "tomato", "wheat", "zucchini", "alabaster", "almond", "antique white", "ash gray", "baby blue", "blush",
+    "brick red", "camouflage green", "canary yellow", "capri", "cardinal", "carmine", "celadon", "cerise", "cerulean", "champagne",
+    "chartreuse", "cherry", "claret", "cobalt", "coconut", "coffee", "concrete", "cool gray", "cream white", "currant",
+    "daffodil", "dandelion", "denim", "desert sand", "dusty rose", "ebony", "ecru", "flamingo", "frost", "ginger",
+    "glaucous", "grape", "gunmetal", "harlequin", "heliotrope", "ice blue", "iris", "iron", "jade green", "jet black",
+    "kelly green", "lavender blush", "lemon chiffon", "light coral", "light cyan", "light goldenrod", "light salmon", "light sea green", "light sky blue", "light slate gray",
+    "light steel blue", "light yellow", "lilac", "linen", "malachite", "mauve", "medium aquamarine", "medium blue", "medium orchid", "medium purple",
+    "medium sea green", "medium slate blue", "medium spring green", "medium turquoise", "medium violet red", "midnight blue", "misty rose", "moss green", "mountain meadow", "mulberry",
+    "old lace", "old rose", "olive drab", "opal", "orange red", "outer space", "oxblood", "pale aqua", "pale blue", "pale brown",
+    "pale carmine", "pale cerulean", "pale chestnut", "pale copper", "pale cornflower blue", "pale cyan", "pale gold", "pale goldenrod", "pale green", "pale lavender",
+    "pale magenta", "pale pink", "pale plum", "pale red violet", "pale robin egg blue", "pale silver", "pale spring bud", "pale taupe", "pale turquoise", "pale violet red",
+    "pastel blue", "pastel brown", "pastel gray", "pastel green", "pastel magenta", "pastel orange", "pastel pink", "pastel purple", "pastel red", "pastel violet",
+    "pastel yellow", "peach puff", "pear", "persian blue", "persian green", "persian indigo", "persian orange", "persian pink", "persian plum", "persian red",
+    "persian rose", "phthalo blue", "phthalo green", "pine green", "pink orange", "pistachio", "powder blue", "prussian blue", "puce", "pumpkin"
+]
